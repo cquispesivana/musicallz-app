@@ -1,4 +1,4 @@
-# Musicallz
+# Musicallz v1.0
 
 A modern **Spotify-inspired local music player** built with **Flutter**.
 
